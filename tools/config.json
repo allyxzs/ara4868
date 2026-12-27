@@ -1,0 +1,33 @@
+{
+ "n": 4868,
+ "name": "Fashion Accessories Guide",
+ "function": "Interactive fashion accessories guide with educational guidance, myths and truths and FAQs",
+ "palette": "#caffbf",
+ "layout": "fitting",
+ "port": 48680,
+ "defaults": [
+  18.0,
+  4.5,
+  1.0,
+  9.0
+ ],
+ "result": [
+  13.5,
+  1.5,
+  13.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (fashion accessories)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M34 44 a26 26 0 0 1 52 0\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\"/><rect x=\"28\" y=\"44\" width=\"64\" height=\"48\" rx=\"10\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"6\"/><path d=\"M28 64 h64 M54 64 h12 v10 h-12 Z\" fill=\"none\" stroke=\"#caffbf\" stroke-width=\"5\"/></svg>"
+}
